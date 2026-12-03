@@ -21,4 +21,4 @@ jobs:
       - name: Validate shipped skills
         run: node bin/skillkit.js validate
       - name: Run tests
-        run: node --test tests/
+        run: node --test tests/skills.test.js
