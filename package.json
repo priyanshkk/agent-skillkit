@@ -1,0 +1,34 @@
+{
+  "name": "agent-skillkit",
+  "version": "0.1.0",
+  "description": "Portable, validated skill packs for coding agents (Claude Code, Cursor, Codex, Copilot) with a zero-dependency CLI.",
+  "type": "module",
+  "bin": {
+    "skillkit": "./bin/skillkit.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "docs"
+  ],
+  "scripts": {
+    "test": "node --test tests/",
+    "lint": "node bin/skillkit.js validate",
+    "list": "node bin/skillkit.js list"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai-agents",
+    "agent-skills",
+    "claude-code",
+    "cursor",
+    "codex",
+    "cli",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "author": "Priyanshu Kumar (https://github.com/priyanshkk)"
+}
