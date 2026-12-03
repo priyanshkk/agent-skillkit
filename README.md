@@ -1,5 +1,10 @@
 # agent-skillkit
 
+[![CI](https://github.com/priyanshkk/agent-skillkit/actions/workflows/ci.yml/badge.svg)](https://github.com/priyanshkk/agent-skillkit/actions/workflows/ci.yml)
+[![Node 18+](https://img.shields.io/badge/node-18%2B-brightgreen)](https://nodejs.org)
+[![Zero dependencies](https://img.shields.io/badge/dependencies-0-blue)](package.json)
+[![License: MIT](https://img.shields.io/badge/license-MIT-black)](LICENSE)
+
 Portable, validated skill packs for coding agents — and a tiny CLI that installs them into the agent you actually use.
 
 Agent skills are having a moment: instead of pasting the same instructions into every new chat, you ship a folder with a `SKILL.md` that any skill-aware agent can load. Most collections are big and unverified. This one stays small, checks itself, and has tests.
